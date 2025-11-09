@@ -1,0 +1,17 @@
+version: 2
+
+models:
+  - name: dim_product
+    description: "Dimension Product được join từ product_names và raw_layer"
+    columns:
+      - name: product_id
+        description: "Khóa chính của sản phẩm"
+        tests:
+          - not_null
+          - unique
+      - name: product_name
+        description: "Tên sản phẩm"
+      - name: option_id
+        description: "ID của tùy chọn sản phẩm"
+      - name: created_at
+        description: "Thời gian tạo bản ghi (chuyển từ fetched_at)"
